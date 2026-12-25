@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apkUrl": "https://github.com/ruben888rm-dot/kilometros-legendarios-updates/releases/download/v0.1.1/kilometros-legendarios-v0.1.1.apk",
-  "notes": "65 rutas: desnivel en todas, tres modos por ruta (juego, ruta real con desnivel y ruta real 100 % con condición de tiempo) y 30 rutas nuevas: 10 históricas (Vía Francígena, Kumano Kodo, Shikoku, Qhapaq Ñan, Aníbal, Vía Egnatia, Cátaros, San Olav, Ruta del Ámbar y Oregon Trail), 10 ultras clásicas más (Hardrock, Leadville, Barkley, Marathon des Sables, Diagonale des Fous, Transvulcania, Zegama, Eiger E101, Lavaredo y Mt. FUJI 100) y 10 legendarias (Odisea, Don Quijote, Oz, centro de la Tierra, Argonautas, El Dorado, Narnia, Santo Grial, Simbad y Atlántida). Y «Conecta tu Strava»: botón «Vincular con Strava» con guía paso a paso y ejemplo relleno; cada persona usa sus propias claves, guardadas solo en su teléfono, y la aplicación se sincroniza sola al abrirla desde la fecha elegida (por defecto, 1 de enero de 2027)."
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apkUrl": "https://github.com/ruben888rm-dot/kilometros-legendarios-updates/releases/download/v0.1.2/kilometros-legendarios-v0.1.2.apk",
+  "notes": "Logros y medallas: cada ruta tiene su medalla y su contador de veces completada (Doble x2, Triple x3, Veterano x5, Leyenda x10), botón «Hacerla otra vez», medalla especial «De un tirón» y «Como en la carrera», medalla dorada «Lo hice de verdad» para rutas hechas sobre el terreno y 35 logros globales en la pantalla Héroe. Además, en la guía «Vincular con Strava» el ejemplo del campo «Sitio web» pasa a ser la web genérica https://example.com. Todo lo demás sigue igual: 65 rutas con desnivel, tres modos por ruta y sincronización con Strava usando tus propias claves, guardadas solo en tu teléfono."
 }
