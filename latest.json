@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "apkUrl": "https://github.com/ruben888rm-dot/kilometros-legendarios-updates/releases/download/v0.1.2/kilometros-legendarios-v0.1.2.apk",
-  "notes": "Logros y medallas: cada ruta tiene su medalla y su contador de veces completada (Doble x2, Triple x3, Veterano x5, Leyenda x10), botón «Hacerla otra vez», medalla especial «De un tirón» y «Como en la carrera», medalla dorada «Lo hice de verdad» para rutas hechas sobre el terreno y 35 logros globales en la pantalla Héroe. Además, en la guía «Vincular con Strava» el ejemplo del campo «Sitio web» pasa a ser la web genérica https://example.com. Todo lo demás sigue igual: 65 rutas con desnivel, tres modos por ruta y sincronización con Strava usando tus propias claves, guardadas solo en tu teléfono."
+  "versionCode": 4,
+  "versionName": "0.1.3",
+  "apkUrl": "https://github.com/ruben888rm-dot/kilometros-legendarios-updates/releases/download/v0.1.3/kilometros-legendarios-v0.1.3.apk",
+  "notes": "Selector de día de Strava: en Héroe, «¿Desde qué día cuenta Strava?» con botones «Desde hoy» y «Desde el 1 de enero de 2027» y calendario para cualquier otro día, también desde la ficha de cada ruta con «Cambiar día». Al cambiar el día estando conectado se sincroniza al momento: un día anterior trae las actividades que falten sin duplicados y un día posterior no borra nada. En instalaciones nuevas cuenta desde hoy. Además, corrección importante de la vinculación: «Conectar con Strava» rechazaba por error cualquier Client ID; ya acepta las claves y la autorización funciona de principio a fin. Todo lo demás sigue igual: 65 rutas con desnivel, tres modos, logros y medallas, y tus claves de Strava guardadas solo en tu teléfono."
 }
